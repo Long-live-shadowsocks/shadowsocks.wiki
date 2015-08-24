@@ -40,20 +40,20 @@ Shadowsocks is a fast tunnel proxy that helps you bypass firewalls.
 
 ### Questions
 
-Make sure to read [Contribute to Shadowsocks](https://github.com/shadowsocks/shadowsocks/blob/master/CONTRIBUTING.md) first before you submit issues or ask questions.
+Make sure to read [Contribute to Shadowsocks](https://github.com/Long-live-shadowsocks/shadowsocks/blob/master/CONTRIBUTING.md) first before you submit issues or ask questions.
 
 - [Troubleshooting]
 - [Mailing list]
 - [Issue Tracker]
 
 [Build Status]:     https://img.shields.io/travis/shadowsocks/shadowsocks/master.svg?style=flat
-[Chinese Readme]:   https://github.com/shadowsocks/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
-[Issue Tracker]:    https://github.com/shadowsocks/shadowsocks/issues?state=open
+[Chinese Readme]:   https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Shadowsocks-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E
+[Issue Tracker]:    https://github.com/Long-live-shadowsocks/shadowsocks/issues?state=open
 [Mailing list]:     http://groups.google.com/group/shadowsocks
 [PyPI]:             https://pypi.python.org/pypi/shadowsocks
 [PyPI version]:     https://img.shields.io/pypi/v/shadowsocks.svg?style=flat
 [Tutorial]:           https://github.com/shadowsocks/shadowsocks/blob/master/README.md
-[Supervisor]:       https://github.com/shadowsocks/shadowsocks/wiki/Configure-Shadowsocks-with-Supervisor
-[TCP_FASTOPEN]:     https://github.com/shadowsocks/shadowsocks/wiki/TCP-Fast-Open
+[Supervisor]:       https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Configure-Shadowsocks-with-Supervisor
+[TCP_FASTOPEN]:     https://github.com/Long-live-shadowsocks/shadowsocks/wiki/TCP-Fast-Open
 [Travis CI]:        https://travis-ci.org/shadowsocks/shadowsocks
-[Troubleshooting]:  https://github.com/shadowsocks/shadowsocks/wiki/Troubleshooting
+[Troubleshooting]:  https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Troubleshooting
