@@ -28,8 +28,8 @@ Shadowsocks is a fast tunnel proxy that helps you bypass firewalls.
     * [Using Shadowsocks with Command Line Tools](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Using-Shadowsocks-with-Command-Line-Tools)
     * [Setup a Shadowsocks Relay](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Setup-a-Shadowsocks-relay)
     * [Forcing Chrome to Use Socks5 Proxy](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Forcing-Chrome-to-Use-Socks5-Proxy)
-    * [OpenVPN over Shadowsocks](https://github.com/shadowsocks/Long-live-shadowsocks/wiki/Connect-to-OpenVPN-over-Shadowsocks)
-    * [Graceful shutdown and restart](https://github.com/shadowsocks/Long-live-shadowsocks/wiki/Graceful-shutdown-and-restart)
+    * [OpenVPN over Shadowsocks](https://github.com/Long-live-shadowsocks/Long-live-shadowsocks/wiki/Connect-to-OpenVPN-over-Shadowsocks)
+    * [Graceful shutdown and restart](https://github.com/Long-live-shadowsocks/Long-live-shadowsocks/wiki/Graceful-shutdown-and-restart)
     * [Change Server on the Fly](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Change-Server-on-the-Fly)
     * [Ban Brute Force Crackers](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Ban-Brute-Force-Crackers)
     * [Block Connection to localhost](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Block-Connection-to-localhost)
@@ -52,7 +52,7 @@ Make sure to read [Contribute to Shadowsocks](https://github.com/Long-live-shado
 [Mailing list]:     http://groups.google.com/group/shadowsocks
 [PyPI]:             https://pypi.python.org/pypi/shadowsocks
 [PyPI version]:     https://img.shields.io/pypi/v/shadowsocks.svg?style=flat
-[Tutorial]:           https://github.com/shadowsocks/shadowsocks/blob/master/README.md
+[Tutorial]:           https://github.com/Long-live-shadowsocks/shadowsocks/blob/master/README.md
 [Supervisor]:       https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Configure-Shadowsocks-with-Supervisor
 [TCP_FASTOPEN]:     https://github.com/Long-live-shadowsocks/shadowsocks/wiki/TCP-Fast-Open
 [Travis CI]:        https://travis-ci.org/shadowsocks/shadowsocks
