@@ -16,7 +16,7 @@ Shadowsocks is a fast tunnel proxy that helps you bypass firewalls.
 - [Optimizing Shadowsocks](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Optimizing-Shadowsocks)
 - Configuration
     * [Configuration via Config File](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Configuration-via-Config-File)
-    * [Generate QR Code for Android or iOS Clients](https://github.com/clowwindy/shadowsocks/wiki/Generate-QR-Code-for-Android-or-iOS-Clients)
+    * [Generate QR Code for Android or iOS Clients](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Generate-QR-Code-for-Android-or-iOS-Clients)
     * [Configure Multiple Users](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Configure-Multiple-Users)
     * [Encryption](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/Encryption)
     * [TCP Fast Open](https://github.com/Long-live-shadowsocks/shadowsocks/wiki/TCP-Fast-Open)
